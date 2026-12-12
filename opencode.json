@@ -1,0 +1,44 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+
+  "//": "Agent behavior is defined via markdown files in .opencode/agent/, .opencode/skill/, and .opencode/command/. This file wires models and default permissions. Adjust model strings to whatever provider/model you're actually running (e.g. muse-spark-1.2-contributor-free) — check OpenCode's current provider docs for exact model IDs, they change.",
+
+  "default_agent": "orchestrator",
+
+  "permission": {
+    "bash": {
+      "*": "ask",
+      "git *": "allow",
+      "git commit *": "ask",
+      "git push *": "deny",
+      "dotnet build*": "allow",
+      "dotnet test*": "allow",
+      "npm run build*": "allow",
+      "npm test*": "allow",
+      "rm *": "ask"
+    }
+  },
+
+  "agent": {
+    "orchestrator": {
+      "mode": "primary",
+      "model": "muse-spark-1.2-contributor-free"
+    },
+    "explorer": {
+      "mode": "subagent",
+      "model": "muse-spark-1.2-contributor-free"
+    },
+    "planner": {
+      "mode": "subagent",
+      "model": "muse-spark-1.2-contributor-free"
+    },
+    "reviewer": {
+      "mode": "subagent",
+      "model": "muse-spark-1.2-contributor-free"
+    },
+    "debugger": {
+      "mode": "subagent",
+      "model": "muse-spark-1.2-contributor-free"
+    }
+  }
+}

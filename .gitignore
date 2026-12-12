@@ -36,3 +36,12 @@ Thumbs.db
 Application/tashrif.API/wwwroot/uploads/
 # Local DB backups (contain PII + connection strings — never commit)
 backups/
+
+.opencode
+.claude
+plans/
+scripts/
+docs/
+sessions/
+CLAUDE.*
+AGENTS.*
