@@ -3,3 +3,7 @@ obj/
 .vs/
 TestResults/
 *.user
+
+# Frontend lives here for the monorepo layout, but the .NET image never
+# needs it — keep the Docker build context lean (Vercel builds Web/).
+Web/
