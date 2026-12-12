@@ -34,3 +34,5 @@ Thumbs.db
 
 # Uploaded files (runtime data)
 Application/tashrif.API/wwwroot/uploads/
+# Local DB backups (contain PII + connection strings — never commit)
+backups/
